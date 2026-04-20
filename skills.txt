@@ -1,0 +1,10 @@
+# Core skills for the Sales Intelligence archetype.
+
+grain-ingest
+google-sheets
+google-doc-report
+slack-poller
+slack-respond
+telegram-delegate
+find-skills
+prompt-injection-guard
