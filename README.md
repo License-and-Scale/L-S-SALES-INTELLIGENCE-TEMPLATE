@@ -27,9 +27,9 @@ agent archetypes.
    ```bash
    ./scripts/render-config.sh openclaw.json.template > ~/.openclaw-my-agent/openclaw.json
    ```
-5. Copy `IDENTITY.md` into the workspace:
+5. Copy `IDENTITY.md` and `CALL-FRAMEWORK.md` into the workspace:
    ```bash
-   cp IDENTITY.md ~/.openclaw-my-agent/workspace/IDENTITY.md
+   cp IDENTITY.md CALL-FRAMEWORK.md ~/.openclaw-my-agent/workspace/
    ```
 6. Install the recommended skills:
    ```bash
@@ -48,6 +48,7 @@ agent archetypes.
 | File | What it is |
 |------|------------|
 | `IDENTITY.md` | Fill-in-the-blank role spec — edit after cloning |
+| `CALL-FRAMEWORK.md` | Call analysis output format + scoring rubric the agent follows |
 | `skills.txt` | Recommended OpenClaw skills for this role |
 | `openclaw.json.template` | Config skeleton using `${ENV_VAR}` placeholders |
 | `scripts/render-config.sh` | Substitutes env vars into the template |
